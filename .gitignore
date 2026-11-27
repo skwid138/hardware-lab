@@ -1,0 +1,21 @@
+# Local Project Plan docs
+.project-plans
+
+# Private captures, raw artifacts, and proprietary material
+.local/
+
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.Python
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
